@@ -1,0 +1,16 @@
+ARTIFICIAL INTELLIGENCE
+
+Artificial Intelligence (Al) is a branch of computer science
+that enables machines to perform tasks requiring human intelligence.
+
+Applications of Al include:
+1. Image Recognition
+
+2. Text Recognition (OCR)
+3. Chatbots
+
+4. Self-driving Cars
+
+5. Voice Assistants
+
+Al is transforming the future of technology.
